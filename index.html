@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="color-scheme" content="light dark">
+<title>Marginalia: a book club planner</title>
+<meta name="description" content="Choose your next book fairly, plan meetings and reading checkpoints, rotate hosts, collect ratings and keep a shelf of everything your book club has read. Everything stays in your browser.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%238c2f39'/%3E%3Crect x='6' y='8' width='5' height='17' rx='1' fill='%23f4efe6'/%3E%3Crect x='13' y='6' width='6' height='19' rx='1' fill='%23e3b768'/%3E%3Crect x='21' y='10' width='5' height='15' rx='1' fill='%23f4efe6'/%3E%3C/svg%3E">
+<meta name="theme-color" content="#f4efe6" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#171412" media="(prefers-color-scheme: dark)">
+<link rel="stylesheet" href="src/style.css?v=6">
+</head>
+<body>
+<div id="leaves" class="leaves" aria-hidden="true"></div>
+<a class="skip" href="#main">Skip to the content</a>
+<header class="mast">
+  <div class="wrap mastbar">
+    <a class="brand" href="#/"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span><span class="bname">Marginalia</span></a>
+    <p id="clubname" class="clubname"></p>
+    <nav aria-label="Main"><ul id="nav"></ul></nav>
+    <div id="tools" class="tools"></div>
+  </div>
+</header>
+<main id="main" class="wrap" tabindex="-1"><noscript><p>Marginalia needs JavaScript. It runs entirely in your browser and sends nothing anywhere.</p></noscript></main>
+<footer class="wrap foot">
+  <p>Your club's information is stored only in this browser. Nothing is uploaded. <a href="#/club">Back it up</a> now and then, and share the backup file with a co-organiser to work from two devices.</p>
+  <p>Marginalia is a planner, not a library: it does not hold the books themselves. <a href="#/about">About</a> · <a href="#/guide">How to use it</a></p>
+</footer>
+<div id="live" class="sr" role="status" aria-live="polite"></div>
+<script type="module" src="src/app.js"></script>
+</body>
+</html>
